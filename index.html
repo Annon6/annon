@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITMDiff | Image-Text Mixing Diffusion for Combinatorial Object Generation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+  <header class="hero">
+    <nav class="topbar">
+      <div class="brand">ITMDiff: Image-Text Mixing Diffusion for Combinatorial Object Generation</div>
+      <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#applications">Applications</a>
+      </div>
+    </nav>
+
+    <section class="hero-layout">
+      <div class="hero-copy">
+        <h1>ITMDiff</h1>
+        <p class="hero-subtitle">A visually grounded image fusion framework for expanding concept design, character creation, and industrial ideation.</p>
+        <p class="hero-text">
+          Our framework takes multiple source images and synthesizes a coherent new concept that preserves identity cues,
+          semantic traits, and structural regularity. The generated fusion result is not only visually compelling, but also
+          usable as a bridge to downstream 3D reconstruction and motion generation.
+        </p>
+        <p class="hero-note">
+          It is designed to make the fused image itself useful: a concept seed that can be reused across IP creation,
+          character prototyping, and industrial ideation.
+        </p>
+        <div class="hero-points">
+          <span>Multi-image fusion</span>
+          <span>Design-ready concepts</span>
+          <span>3D and motion reuse</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="ITMDiff_ICML20264.pdf">Read Paper</a>
+          <a class="button button-secondary" href="#gallery">View Results</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <article class="hero-card hero-showcase">
+          <div class="hero-card-label">Featured Fusion</div>
+          <div class="case-header hero-case-header">
+            <span>Source A</span>
+            <span>Source B</span>
+            <span>Fusion</span>
+            <span>3D Application</span>
+          </div>
+          <div class="hero-case-main">
+            <img src="original_dataset/footwear.png" alt="Source footwear">
+            <img src="original_dataset/bunny2pumpkin2plush.jpg" alt="Source bunny pumpkin plush">
+            <img src="image/IP_design/footwear_bunny2pumpkin2plush.png" alt="Featured fusion result combining footwear and bunny plush concepts">
+            <img src="gifs/footwear_bunny2pumpkin2plush.gif" alt="3D-ready visualization of fusion result">
+          </div>
+          <div class="hero-motion">
+            <img src="motion_gifs/footwear_bunny2pumpkin2plush.gif" alt="Motion-ready visualization of fusion result">
+          </div>
+        </article>
+      </div>
+    </section>
+  </header>
+
+  <main class="content-shell">
+    <section class="section intro-section" id="overview">
+      <div class="section-heading">
+        <p class="section-kicker">Overview</p>
+        <h2>From source images to reusable creative concepts</h2>
+      </div>
+      <div class="overview-grid">
+        <article class="glass-panel abstract-panel">
+          <h3>Abstract</h3>
+          <p>
+            ITMDiff studies image-level concept fusion: given multiple visual inputs, the model generates a new image that
+            meaningfully combines the appearance, semantics, and design language of the sources. Instead of producing a loose
+            collage, the goal is a coherent, design-worthy concept image that can support practical creation workflows.
+          </p>
+          <p>
+            Across IP creation, character prototyping, and industrial design, our results show that image fusion can function
+            as an upstream creativity tool. The fused outputs remain expressive enough for presentation while also serving as
+            inputs for downstream pipelines such as 3D asset generation and motion synthesis.
+          </p>
+        </article>
+
+        <article class="glass-panel metrics-panel">
+          <h3>Why it matters</h3>
+          <ul class="feature-list">
+            <li>Fuses semantic identity from multiple source images into one unified visual concept.</li>
+            <li>Supports creator-facing workflows rather than isolated aesthetic generation.</li>
+            <li>Produces outputs that transfer naturally to 3D reconstruction and motion generation.</li>
+            <li>Expands exploration space for entertainment design and product ideation.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="section-heading">
+        <p class="section-kicker">Qualitative Results</p>
+        <h2>Fusion outputs and downstream reuse</h2>
+      </div>
+
+      <div class="gallery-group">
+        <div class="gallery-heading">
+          <h3>IP Series Creation</h3>
+          <p>The fused image acts as a concept seed, then extends to 3D and motion-based secondary creation.</p>
+        </div>
+        <div class="case-grid">
+          <figure class="case-card">
+            <div class="case-header">
+              <span>Source A</span>
+              <span>Source B</span>
+              <span>Fusion</span>
+              <span>3D</span>
+            </div>
+            <div class="case-main">
+              <img src="original_dataset/footwear.png" alt="Source image footwear">
+              <img src="original_dataset/bunny2pumpkin2plush.jpg" alt="Source image bunny plush">
+              <img src="image/IP_design/footwear_bunny2pumpkin2plush.png" alt="Fusion result for footwear and plush">
+              <img src="gifs/footwear_bunny2pumpkin2plush.gif" alt="3D result for fusion concept">
+            </div>
+            <div class="case-motion">
+              <img src="motion_gifs/footwear_bunny2pumpkin2plush.gif" alt="Motion result for fusion concept">
+            </div>
+          </figure>
+
+          <figure class="case-card">
+            <div class="case-header">
+              <span>Source A</span>
+              <span>Source B</span>
+              <span>Fusion</span>
+              <span>3D</span>
+            </div>
+            <div class="case-main">
+              <img src="original_dataset/horse.png" alt="Source image horse">
+              <img src="original_dataset/bunny2pumpkin2plush.jpg" alt="Source image bunny plush">
+              <img src="image/IP_design/horse_bunny2pumpkin2plush.png" alt="Fusion result for horse and plush">
+              <img src="gifs/horse_bunny2pumpkin2plush.gif" alt="3D result for horse plush fusion">
+            </div>
+            <div class="case-motion">
+              <img src="motion_gifs/horse_bunny2pumpkin2plush.gif" alt="Motion result for horse plush fusion">
+            </div>
+          </figure>
+
+          <figure class="case-card">
+            <div class="case-header">
+              <span>Source A</span>
+              <span>Source B</span>
+              <span>Fusion</span>
+              <span>3D</span>
+            </div>
+            <div class="case-main">
+              <img src="original_dataset/Hippopotamus.png" alt="Source image hippopotamus">
+              <img src="original_dataset/bunny2pumpkin2plush.jpg" alt="Source image bunny plush">
+              <img src="image/IP_design/Hippopotamus_bunny2pumpkin2plush.png" alt="Fusion result for hippopotamus and plush">
+              <img src="gifs/Hippopotamus_bunny2pumpkin2plush.gif" alt="3D result for hippopotamus plush fusion">
+            </div>
+            <div class="case-motion">
+              <img src="motion_gifs/Hippopotamus_bunny2pumpkin2plush.gif" alt="Motion result for hippopotamus plush fusion">
+            </div>
+          </figure>
+
+          <figure class="case-card">
+            <div class="case-header">
+              <span>Source A</span>
+              <span>Source B</span>
+              <span>Fusion</span>
+              <span>3D</span>
+            </div>
+            <div class="case-main">
+              <img src="original_dataset/truck.png" alt="Source image truck">
+              <img src="original_dataset/bunny2pumpkin2plush.jpg" alt="Source image bunny plush">
+              <img src="image/IP_design/truck_bunny2pumpkin2plush.png" alt="Fusion result for truck and plush">
+              <img src="gifs/truck_bunny2pumpkin2plush.gif" alt="3D result for truck plush fusion">
+            </div>
+            <div class="case-motion">
+              <img src="motion_gifs/truck_bunny2pumpkin2plush.gif" alt="Motion result for truck plush fusion">
+            </div>
+          </figure>
+        </div>
+      </div>
+
+      <div class="gallery-group">
+        <div class="gallery-heading">
+          <h3>Expanded Character Design Space</h3>
+          <p>New creature and hero concepts emerge from semantically diverse inputs while staying visually coherent.</p>
+        </div>
+        <div class="case-grid">
+          <figure class="case-card">
+            <div class="case-header">
+              <span>Source A</span>
+              <span>Source B</span>
+              <span>Fusion</span>
+              <span>3D</span>
+            </div>
+            <div class="case-main">
+              <img src="original_dataset/metatherian_koala.jpg" alt="Source image koala">
+              <img src="original_dataset/iron2man2figurine.png" alt="Source image iron figurine">
+              <img src="image/film_char_design/koala_iron2man2figurine.png" alt="Fusion result for koala and iron figurine">
+              <img src="gifs/koala_iron2man2figurine.gif" alt="3D result for koala and iron figurine fusion">
+            </div>
+            <div class="case-motion">
+              <img src="motion_gifs/koala_iron2man2figurine.gif" alt="Motion result for koala and iron figurine fusion">
+            </div>
+          </figure>
+
+          <figure class="case-card">
+            <div class="case-header">
+              <span>Source A</span>
+              <span>Source B</span>
+              <span>Fusion</span>
+              <span>3D</span>
+            </div>
+            <div class="case-main">
+              <img src="original_dataset/frog.png" alt="Source image frog">
+              <img src="original_dataset/ultraman2figurine.jpg" alt="Source image ultraman figurine">
+              <img src="image/film_char_design/frog_ultraman2figurine.png" alt="Fusion result for frog and ultraman figurine">
+              <img src="gifs/frog_ultraman2figurine.gif" alt="3D result for frog and ultraman figurine fusion">
+            </div>
+            <div class="case-motion">
+              <img src="motion_gifs/frog_ultraman2figurine.gif" alt="Motion result for frog and ultraman figurine fusion">
+            </div>
+          </figure>
+
+          <figure class="case-card">
+            <div class="case-header">
+              <span>Source A</span>
+              <span>Source B</span>
+              <span>Fusion</span>
+              <span>3D</span>
+            </div>
+            <div class="case-main">
+              <img src="original_dataset/person_skunk.jpg" alt="Source image skunk">
+              <img src="original_dataset/iron2man2figurine.png" alt="Source image iron figurine">
+              <img src="image/film_char_design/skunk_iron2man2figurine.png" alt="Fusion result for skunk and iron figurine">
+              <img src="gifs/skunk_iron2man2figurine.gif" alt="3D result for skunk and iron figurine fusion">
+            </div>
+            <div class="case-motion">
+              <img src="motion_gifs/skunk_iron2man2figurine.gif" alt="Motion result for skunk and iron figurine fusion">
+            </div>
+          </figure>
+
+          <figure class="case-card">
+            <div class="case-header">
+              <span>Source A</span>
+              <span>Source B</span>
+              <span>Fusion</span>
+              <span>3D</span>
+            </div>
+            <div class="case-main">
+              <img src="original_dataset/Hippopotamus.png" alt="Source image hippopotamus">
+              <img src="original_dataset/ultraman2figurine.jpg" alt="Source image ultraman figurine">
+              <img src="image/film_char_design/Hippopotamus_ultraman2figurine.png" alt="Fusion result for hippopotamus and ultraman figurine">
+              <img src="gifs/Hippopotamus_ultraman2figurine.gif" alt="3D result for hippopotamus and ultraman figurine fusion">
+            </div>
+            <div class="case-motion">
+              <img src="motion_gifs/Hippopotamus_ultraman2figurine.gif" alt="Motion result for hippopotamus and ultraman figurine fusion">
+            </div>
+          </figure>
+        </div>
+      </div>
+
+      <div class="gallery-group">
+        <div class="gallery-heading">
+          <h3>Industrial Design Applications</h3>
+          <p>Functional artifacts and expressive visual motifs can be merged into design-ready concept directions.</p>
+        </div>
+        <div class="case-grid">
+          <figure class="case-card compact-card">
+            <div class="case-header">
+              <span>Source A</span>
+              <span>Source B</span>
+              <span>Fusion</span>
+              <span>3D</span>
+            </div>
+            <div class="case-main">
+              <img src="original_dataset/Ladybug.png" alt="Source image ladybug">
+              <img src="original_dataset/joystick.jpg" alt="Source image joystick">
+              <img src="image/indus_design/Ladybug_joystick.png" alt="Fusion result for ladybug and joystick">
+              <img src="gifs/Ladybug_joystick.gif" alt="3D result for ladybug and joystick fusion">
+            </div>
+          </figure>
+
+          <figure class="case-card compact-card">
+            <div class="case-header">
+              <span>Source A</span>
+              <span>Source B</span>
+              <span>Fusion</span>
+              <span>3D</span>
+            </div>
+            <div class="case-main">
+              <img src="original_dataset/joystick.jpg" alt="Source image joystick">
+              <img src="original_dataset/Fireboat.jpg" alt="Source image fireboat">
+              <img src="image/indus_design/joystick_Fireboat.png" alt="Fusion result for joystick and fireboat">
+              <img src="gifs/joystick_Fireboat.gif" alt="3D result for joystick and fireboat fusion">
+            </div>
+          </figure>
+
+          <figure class="case-card compact-card">
+            <div class="case-header">
+              <span>Source A</span>
+              <span>Source B</span>
+              <span>Fusion</span>
+              <span>3D</span>
+            </div>
+            <div class="case-main">
+              <img src="original_dataset/joystick.jpg" alt="Source image joystick">
+              <img src="original_dataset/musical1instrument_accordion.jpg" alt="Source image accordion">
+              <img src="image/indus_design/joystick_accordion.png" alt="Fusion result for joystick and accordion">
+              <img src="gifs/joystick_accordion.gif" alt="3D result for joystick and accordion fusion">
+            </div>
+          </figure>
+
+          <figure class="case-card compact-card">
+            <div class="case-header">
+              <span>Source A</span>
+              <span>Source B</span>
+              <span>Fusion</span>
+              <span>3D</span>
+            </div>
+            <div class="case-main">
+              <img src="original_dataset/joystick.jpg" alt="Source image joystick">
+              <img src="original_dataset/doll2figurine.png" alt="Source image doll figurine">
+              <img src="image/indus_design/joystick_doll2figurine.png" alt="Fusion result for joystick and doll figurine">
+              <img src="gifs/joystick_doll2figurine.gif" alt="3D result for joystick and doll figurine fusion">
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="applications">
+      <div class="section-heading">
+        <p class="section-kicker">Applications</p>
+        <h2>Three creative directions enabled by fusion</h2>
+      </div>
+
+      <div class="application-grid">
+        <article class="application-card">
+          <div class="application-media">
+            <img src="image/IP_design/Hippopotamus_bunny2pumpkin2plush.png" alt="IP design application result">
+          </div>
+          <div class="application-copy">
+            <h3>IP Series Creation</h3>
+            <p>Generate memorable concept images by merging iconic traits from different visual sources into a unified new mascot or collectible identity.</p>
+          </div>
+        </article>
+
+        <article class="application-card">
+          <div class="application-media">
+            <img src="image/film_char_design/frog_ultraman2figurine.png" alt="Expanded character design application result">
+          </div>
+          <div class="application-copy">
+            <h3>Character Design Space Expansion</h3>
+            <p>Explore fresh character archetypes for film, animation, and games through controllable multi-concept fusion.</p>
+          </div>
+        </article>
+
+        <article class="application-card">
+          <div class="application-media">
+            <img src="image/indus_design/Ladybug_joystick.png" alt="Industrial design application result">
+          </div>
+          <div class="application-copy">
+            <h3>Industrial Design Ideation</h3>
+            <p>Blend functional products and expressive forms to inspire concept-stage product design, shape exploration, and styling directions.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
